@@ -1,0 +1,6 @@
+langchain
+langchain-ollama
+pandas
+pinecone
+langchain-pinecone
+python-dotenv

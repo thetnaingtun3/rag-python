@@ -1,0 +1,14 @@
+[project]
+name = "rag-python"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain>=0.3.27",
+    "langchain-ollama>=0.3.8",
+    "langchain-pinecone>=0.2.12",
+    "pandas>=2.3.2",
+    "pinecone>=7.3.0",
+    "python-dotenv>=1.1.1",
+]
