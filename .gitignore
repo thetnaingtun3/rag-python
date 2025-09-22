@@ -1,4 +1,3 @@
-
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
@@ -97,10 +96,7 @@ $RECYCLE.BIN/
 # Local data
 data/*.log
 data/*.tmp
-
-# Allow .txt files in the data folder
-data/*
-!data/*.txt
+data/
 
 # Ignore lock files
 uv.lock
